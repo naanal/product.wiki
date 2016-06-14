@@ -21,7 +21,7 @@
  + Packtpub Tutorial on python-ldap [1](https://www.packtpub.com/books/content/python-ldap-applications-part-1-installing-and-configuring-python-ldap-library-and-bin), [2](https://www.packtpub.com/books/content/configuring-and-securing-python-ldap-applications-part-2), [3](https://www.packtpub.com/article/python-ldap-applications-more-ldap-operations-and-the-ldap-url-library), [4](https://www.packtpub.com/article/python-ldap-applications-ldap-schema) 
  + [LDAP Programming in Python](https://www.linuxjournal.com/article/6988)
 
->  Note : **I recommend to use ldap3 to access AD.** It's little powerful, simple and having good documentation when compared to native python-ldap
+>  Note : **I recommend to use ldap3 to access AD.** It's little simple and having good documentation when compared to native python-ldap
 
 **Sample Python LDAP Scripts**
  + [Python-Ldap](http://www.grotan.com/ldap/python-ldap-samples.html)
