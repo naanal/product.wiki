@@ -9,3 +9,7 @@ The Below article explain about how to map a User in Active Directory to a Virtu
    * Familiarity with Python, Django and Angular
    * Openstack Horizon workflow
    * Go through [Useful Resources](https://github.com/naanal/product/wiki/Useful-Resources#lightweight-directory-access-protocol-ldap-and-active-directory-ad)
+
+#### Setup 
+
+![](https://www.dropbox.com/s/unbfer70bpstnaa/vdi.png?dl=0)
