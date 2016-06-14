@@ -13,6 +13,7 @@
   + [What is CN, OU, DC ?](http://stackoverflow.com/questions/18756688/what-are-cn-ou-dc-in-an-ldap-search)
   + [What is LDAP ?](http://www.gracion.com/server/whatldap.html)
   + [ldap](http://stackoverflow.com/questions/tagged/ldap), [ldap-query](http://stackoverflow.com/questions/tagged/ldap-query)
+  + OU vs Groups [1](https://blog.varonis.com/the-difference-between-organizational-units-and-active-directory-groups/), [2](http://www.windowsecurity.com/articles-tutorials/authentication_and_encryption/back-basics-groups-vs-organizational-units-active-directory.html)
 
 **Documentations**
 
