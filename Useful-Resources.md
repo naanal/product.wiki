@@ -12,6 +12,7 @@
   + [ADAM, Active Directory, LDAP, ADFS, Identity](http://stackoverflow.com/questions/4619911/adam-active-directory-ldap-adfs-identity?rq=1)
   + [What is CN, OU, DC ?](http://stackoverflow.com/questions/18756688/what-are-cn-ou-dc-in-an-ldap-search)
   + [What is LDAP ?](http://www.gracion.com/server/whatldap.html)
+  + [ldap](http://stackoverflow.com/questions/tagged/ldap), [ldap-query](http://stackoverflow.com/questions/tagged/ldap-query)
 
 **Documentations**
 
@@ -35,3 +36,4 @@
  + [Documentation](https://pythonhosted.org/django-auth-ldap/). Poor Documenation :-1: 
  + [Configuration Explanation](http://www.spannerbracket.com/wordpress/?p=40)
  + Third Party Useful Repos [django-python3-ldap](https://github.com/etianen/django-python3-ldap/blob/master/django_python3_ldap)
+ + [django-auth-ldap](http://stackoverflow.com/questions/tagged/django-auth-ldap)
