@@ -16,7 +16,6 @@ The Below article explain about how to map a User in Active Directory to a Virtu
 
 ![setup](https://github.com/naanal/product/blob/master/doc/vdi.png)
 
-> High availability of Active Directory Domain Controller is **NOT** ensured here. If the Windows Server VM goes down then users can't login into their Desktop VM
 
 #### What is to be Done ?
 
