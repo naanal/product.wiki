@@ -25,13 +25,12 @@
 
 **Sample Python LDAP Scripts**
  + [Python-Ldap](http://www.grotan.com/ldap/python-ldap-samples.html)
- + [User Binding]()
- + [List Users with Enabled and Disabled Status]()
- + [Create New User]()
- + [Update User]()
- + [Delete User]()
- + [Change User Password]()
- + [List All Organizational Unit]()
+ + [User Binding](https://github.com/naanal/reference/blob/master/python-scripts/ldap/1.%20binding.py)
+ + [List Users](https://github.com/naanal/reference/blob/master/python-scripts/ldap/2.%20user_list.py)
+ + [Create New User](https://github.com/naanal/reference/blob/master/python-scripts/ldap/4.%20user_creation.py)
+ + [Delete User](https://github.com/naanal/reference/blob/master/python-scripts/ldap/6.%20user_deletion.py)
+ + [Change User Password](https://github.com/naanal/reference/blob/master/python-scripts/ldap/5.%20modify_password.py)
+ + [List All Organizational Unit](https://github.com/naanal/reference/blob/master/python-scripts/ldap/3.%20ou_list.py)
 
 **Django LDAP Authentication**
  + [Documentation](https://pythonhosted.org/django-auth-ldap/). Poor Documenation :-1: 
