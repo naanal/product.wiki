@@ -71,20 +71,20 @@ With the help of LDAP, Users are continuously retrieved from Active Directory an
 
 >    | Method | URL                       |  Explanation                                             |
 >    |:------:|:-------------------------:|:--------------------------------------------------------:|
->    | GET    | [/vdi/users]()            |  Retrive Users from AD, store in local db and return it  |
->    | POST   | [/vdi/users]()            |  Create a new User                                       |
->    | PUT    | [/vdi/users/{username}]() |  Update a existing User (like rename, change password)   |
->    | DELETE | [/vdi/users/{username}]() |  Disable or Delete User                                  |
+>    | GET    | [/ldap/users]()            |  Retrive Users from AD, store in local db and return it  |
+>    | POST   | [/ldap/users/]()           |  Create a new User                                       |
+>    | PUT    | [/ldap/users/{username}]() |  Update a existing User (like rename, change password)   |
+>    | DELETE | [/ldap/users/]()           |  Disable or Delete User                                  |
 
 > 2. api/vdi/users_vms
 
 
 >    | Method | URL                           |  Explanation                                               |
 >    |:------:|:-----------------------------:|:----------------------------------------------------------:|
->    | GET    | [/vdi/users_vms]()            |  list users and assoicated VM                              |
->    | POST   | [/vdi/users_vms]()            |  Create a new User-VM Mapping                              |
->    | PUT    | [/vdi/users_vms/{user}]()     |  change the status to -1 in mapping table                  |
->    | DELETE | [/vdi/users_vms/{vmid}]()     |  Delete the entry in mapping table                         |
+>    | GET    | [/ldap/users_vms]()            |  list users and assoicated VM                              |
+>    | POST   | [/ldap/users_vms]()            |  Create a new User-VM Mapping                              |
+>    | PUT    | [/ldap/users_vms/{user}]()     |  change the status to -1 in mapping table                  |
+>    | DELETE | [/ldap/users_vms/{vmid}]()     |  Delete the entry in mapping table                         |
 
 
 ***
