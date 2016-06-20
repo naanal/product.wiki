@@ -40,3 +40,6 @@
 
 ### DEVSTACK
  + [Change endpoint IP addresses after OpenStack installation with DevStack](http://www.symantec.com/connect/blogs/change-endpoint-ip-addresses-after-openstack-installation-devstack)
+
+### Horizon
+ + [Horizon RESTAPI](https://wiki.openstack.org/wiki/Horizon/RESTAPI)
