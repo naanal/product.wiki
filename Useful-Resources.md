@@ -37,3 +37,6 @@
  + [Configuration Explanation](http://www.spannerbracket.com/wordpress/?p=40)
  + Third Party Useful Repos [django-python3-ldap](https://github.com/etianen/django-python3-ldap/blob/master/django_python3_ldap)
  + [django-auth-ldap](http://stackoverflow.com/questions/tagged/django-auth-ldap)
+
+### DEVSTACK
+ + [Change endpoint IP addresses after OpenStack installation with DevStack](http://www.symantec.com/connect/blogs/change-endpoint-ip-addresses-after-openstack-installation-devstack)
