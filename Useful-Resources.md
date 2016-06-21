@@ -43,3 +43,33 @@
 
 ### Horizon
  + [Horizon RESTAPI](https://wiki.openstack.org/wiki/Horizon/RESTAPI)
+
+### Using Openstack API from Javascript Application
+
+  First CORS must enabled in server
+
+**What is cors ?**
+
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS
+https://spring.io/understanding/CORS
+https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
+http://specs.openstack.org/openstack/openstack-specs/specs/cors-support.html
+
+
+**Tried Methods**
+
+https://ianunruh.com/2014/11/openstack-cors.html
+https://blog.sileht.net/configuring-cors-for-gnocchi-and-keystone.html
+http://enable-cors.org/server_apache.html
+https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension
+http://www.html5rocks.com/en/tutorials/cors/
+
+**Refered Discussions :**
+
+http://stackoverflow.com/questions/28046422/django-cors-headers-not-work/32115977#32115977
+http://stackoverflow.com/questions/25232448/django-rest-framework-angular-js-preflight-options-request
+http://stackoverflow.com/questions/16345273/cannot-get-cors-to-work-with-contentype-django-rest-framework
+http://stackoverflow.com/questions/19743396/cors-cannot-use-wildcard-in-access-control-allow-origin-when-credentials-flag-i
+http://stackoverflow.com/questions/17931158/angularjs-django-rest-framework-cors-csrf-cookie-not-showing-up-in-client
+http://security.stackexchange.com/questions/43639/why-is-the-access-control-allow-origin-header-necessary
+https://scheinast.eu/apache2-invalid-command-header-perhaps-misspelled-or-defined-by-a-module-not-included-in-the-server-configuration/
