@@ -14,6 +14,8 @@
   + [What is LDAP ?](http://www.gracion.com/server/whatldap.html)
   + [ldap](http://stackoverflow.com/questions/tagged/ldap), [ldap-query](http://stackoverflow.com/questions/tagged/ldap-query)
   + OU vs Groups [1](https://blog.varonis.com/the-difference-between-organizational-units-and-active-directory-groups/), [2](http://www.windowsecurity.com/articles-tutorials/authentication_and_encryption/back-basics-groups-vs-organizational-units-active-directory.html)
+  + [Deny and allow workstation logons with Group Policy](https://4sysops.com/archives/deny-and-allow-workstation-logons-with-group-policy/)
+  + [AD Basics](https://zappytech.wordpress.com/2013/03/19/active-directory-basics/)
 
 **Documentations**
 
