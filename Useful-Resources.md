@@ -16,7 +16,7 @@
   + OU vs Groups [1](https://blog.varonis.com/the-difference-between-organizational-units-and-active-directory-groups/), [2](http://www.windowsecurity.com/articles-tutorials/authentication_and_encryption/back-basics-groups-vs-organizational-units-active-directory.html)
   + [Deny and allow workstation logons with Group Policy](https://4sysops.com/archives/deny-and-allow-workstation-logons-with-group-policy/)
   + [AD Basics](https://zappytech.wordpress.com/2013/03/19/active-directory-basics/)
-  + [Enable Remote Desktop Connections](http://www.petenetlive.com/KB/Article/0000043)
+  + Enable Remote Desktop Connections [1](http://www.petenetlive.com/KB/Article/0000043), [2](http://www.seanlabrie.com/2011/use-group-policy-to-enable-remote-desktop-connection-on-a-group-of-pcs/)
 
 **Documentations**
 
