@@ -53,7 +53,7 @@ The Below article explain about how to map a User in Active Directory to a Virtu
 
 >    | Method | URL                           |  Explanation                                               |
 >    |:------:|:-----------------------------:|:----------------------------------------------------------:|
->    | GET    | [/ldap/available_computers](https://github.com/naanal/product/wiki/REST-APIs#list-available-computers) |  list of all available                                     |
+>    | GET    | [/ldap/available_computers](https://github.com/naanal/product/wiki/REST-APIs#list-available-computers) |  list of all available computers                                    |
 
 
 > 4. api/ldap/map
