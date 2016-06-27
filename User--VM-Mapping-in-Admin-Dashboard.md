@@ -25,66 +25,43 @@ The Below article explain about how to map a User in Active Directory to a Virtu
   
 #### How is to be Done ?
 
-  We are going to write REST APIs for all backend process, maintain some database records and angular for frontend.
-
- **Database Records :**
-
-Database Name: vdi
-
-
-1. List of Enabled/Disabled Users
-
-> tablename: users
-
-> | id | username (Unique) | status |
-> |:--:|:-----------------:| ------:|
-> | 0  | user-1            |   1    |
-> | 1  | user-2            |   0    |
-> | 2  | user-3            |   1    |
-> | 2  | user-4            |   1    |
-
-> Note: status 0 - disabled users, status 1- enabled users.
-
-> Possible Future Changes - user table may contain group or Organizational unit that the user belongs to.
-
-With the help of LDAP, Users are continuously retrieved from Active Directory and stored in local database for every 30 second. (We have to continuously sync our db with active directory so that changes made in AD reflected in local db )
-
-2. List of User-VM
-
-> tablename: users_vms
-
-> | id | username (Unique) | instance id         | status   |
-> |:--:|:-----------------:|:-------------------:|:--------:|
-> | 1  | user-2            | 23sj-shbd-sfhf-fgff |    1     |
-> | 2  | user-3            | jhbd-sjkd-skjs-kssn |    1     |
-> | 2  | user-4            | sjsk-skjj-ajnm-msaj |   -1     |
-
-> Note: status 1 - Active VM, status -1 - Disabled Users VM.
-
-> This is one to one relationship
+  We are written REST APIs that directly query records from AD using ldap3 and angular for frontend.
 
 ***
 
  **REST API :**
 
-> 1. api/vdi/users
+> 1. api/ldap/users
 
 >    | Method | URL                       |  Explanation                                             |
 >    |:------:|:-------------------------:|:--------------------------------------------------------:|
->    | GET    | [/ldap/users]()            |  Retrive Users from AD, store in local db and return it  |
->    | POST   | [/ldap/users/]()           |  Create a new User                                       |
->    | PUT    | [/ldap/users/{username}]() |  Update a existing User (like rename, change password)   |
->    | DELETE | [/ldap/users/]()           |  Disable or Delete User                                  |
+>    | GET    | [/ldap/users](https://github.com/naanal/product/wiki/REST-APIs#list-users)           |  List of users                                           |
+>    | POST   | [/ldap/users](https://github.com/naanal/product/wiki/REST-APIs#create-new-users)           |  Create a new User                                       |
+>    | PUT    | [/ldap/users]()           |  Update a existing User (like rename, change password)   |
+>    | DELETE | [/ldap/users](https://github.com/naanal/product/wiki/REST-APIs#disable-users)           |  Disable or Delete User                                  |
 
-> 2. api/vdi/users_vms
+> 2. api/ldap/computers
 
 
 >    | Method | URL                           |  Explanation                                               |
 >    |:------:|:-----------------------------:|:----------------------------------------------------------:|
->    | GET    | [/ldap/users_vms]()            |  list users and assoicated VM                              |
->    | POST   | [/ldap/users_vms]()            |  Create a new User-VM Mapping                              |
->    | PUT    | [/ldap/users_vms/{user}]()     |  change the status to -1 in mapping table                  |
->    | DELETE | [/ldap/users_vms/{vmid}]()     |  Delete the entry in mapping table                         |
+>    | GET    | [/ldap/computers](https://github.com/naanal/product/wiki/REST-APIs#list-computers)            |  list of all computers with available status              |
+
+
+> 3. api/ldap/available_computers
+
+
+>    | Method | URL                           |  Explanation                                               |
+>    |:------:|:-----------------------------:|:----------------------------------------------------------:|
+>    | GET    | [/ldap/available_computers](https://github.com/naanal/product/wiki/REST-APIs#list-available-computers) |  list of all available                                     |
+
+
+> 4. api/ldap/map
+
+
+>    | Method | URL                           |  Explanation                                               |
+>    |:------:|:-----------------------------:|:----------------------------------------------------------:|
+>    | POST   | [/ldap/map](https://github.com/naanal/product/wiki/REST-APIs#map-users-to-computers)                 |  Map a user to a Vm or Auto Mapping users to available vms |
 
 
 ***
