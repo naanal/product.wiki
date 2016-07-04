@@ -14,48 +14,53 @@ Request Parameter : None
 
 Response :
 
-	[
+     [
 	  {
-	    "computer": null,
-	    "dn": "CN=Administrator,CN=Users,DC=naanal,DC=local",
-	    "status": 512,
-	    "username": "Administrator"
+	    "computer": "shan,WIN-46RBIGNC9DF",
+	    "group": [
+	      "CN=allow,OU=groups,OU=Police,DC=naanal,DC=local"
+	    ],
+	    "lastLogon": "2016-07-04 05:36:38",
+	    "mail": null,
+	    "status": 66048,
+	    "user_dn": "CN=shan,OU=Police,DC=naanal,DC=local",
+	    "username": "shan"
 	  },
 	  {
-	    "computer": null,
-	    "dn": "CN=raja,OU=users,OU=Police,DC=naanal,DC=local",
+	    "computer": "WIND,WIN-46RBIGNC9DF",
+	    "group": [
+	      "CN=normalusers,OU=groups,OU=Police,DC=naanal,DC=local",
+	      "CN=allow,OU=groups,OU=Police,DC=naanal,DC=local"
+	    ],
+	    "lastLogon": "1601-01-01 00:00:00+00:00",
+	    "mail": "----",
 	    "status": 512,
-	    "username": "raja"
+	    "user_dn": "CN=r1,OU=users,OU=Police,DC=naanal,DC=local",
+	    "username": "r1"
 	  },
 	  {
-	    "computer": "MYLAP-PC",
-	    "dn": "CN=u1,OU=users,OU=Police,DC=naanal,DC=local",
+	    "computer": "MYLAP-PC,WIN-46RBIGNC9DF",
+	    "group": [
+	      "CN=normalusers,OU=groups,OU=Police,DC=naanal,DC=local",
+	      "CN=allow,OU=groups,OU=Police,DC=naanal,DC=local"
+	    ],
+	    "lastLogon": "1601-01-01 00:00:00+00:00",
+	    "mail": "----",
 	    "status": 512,
-	    "username": "u1"
+	    "user_dn": "CN=r2,OU=users,OU=Police,DC=naanal,DC=local",
+	    "username": "r2"
 	  },
 	  {
-	    "computer": "GVPC",
-	    "dn": "CN=u2,OU=users,OU=Police,DC=naanal,DC=local",
+	    "computer": "SHAN,WIN-46RBIGNC9DF",
+	    "group": [
+	      "CN=normalusers,OU=groups,OU=Police,DC=naanal,DC=local",
+	      "CN=allow,OU=groups,OU=Police,DC=naanal,DC=local"
+	    ],
+	    "lastLogon": "1601-01-01 00:00:00+00:00",
+	    "mail": "hindu@gmial.com",
 	    "status": 512,
-	    "username": "u2"
-	  },
-	  {
-	    "computer": null,
-	    "dn": "CN=m3,OU=users,OU=Police,DC=naanal,DC=local",
-	    "status": 512,
-	    "username": "m3"
-	  },
-	  {
-	    "computer": "WINDOWS-2",
-	    "dn": "CN=m4,OU=users,OU=Police,DC=naanal,DC=local",
-	    "status": 512,
-	    "username": "m4"
-	  },
-	  {
-	    "computer": "NAANAL-PC",
-	    "dn": "CN=m5,OU=users,OU=Police,DC=naanal,DC=local",
-	    "status": 512,
-	    "username": "m5"
+	    "user_dn": "CN=hindu,OU=users,OU=Police,DC=naanal,DC=local",
+	    "username": "hindu"
 	  }
 	]
 
@@ -67,40 +72,130 @@ Response :
 > |:------:|:-------------:|
 > | POST   | Create New Users in Active Directory        |
 
+
+**Without VM Mapping**
+
 Request Parameter :
 
-        {
-            "users" : [
-                {
-                    "username" : "xyz",
-                    "password": "p@ssw0rd",
-                    "ou": "Police",
-                    "dns":"naanal.local"
-                },
-                {
-                    "username" : "abc",
-                    "password": "p@ssrd",
-                    "ou": "Police",
-                    "dns":"naanal.local"
-                },
-            ]
-        }
+      {
+	      "users":[
+		  {
+		      "username": "abc",
+		      "password":"p@ssw0rd",
+		      "mail":"abc@gmial.com"
+		  },
+		  {
+		      "username": "tamil",
+		      "password":"p@ssw0rd"
+		  }
+		  ],
+		"isAssignVm":"False",
+		"isAutoMap":"True"
+	}
 
 Response :
 
       [
           {
             "action": "creation",
-            "status: "success",
-            "user": "xyz"
+            "status: "abc successfully created",
+            "user": "abc",
+            "user_dn": "cn=abc,ou=users,ou=Police,dc=naanal,dc=local"
           },
           {
             "action": "creation",
-            "status": "entryAlreadyExist in the users",
-            "user": "abc"
+            "status: "tamil successfully created",
+            "user": "tamil",
+            "user_dn": "cn=tamil,ou=users,ou=Police,dc=naanal,dc=local"
+
           }
         ]
 
+**Auto Assign VMs**
+
+Request Parameter :
+
+      {
+	      "users":[
+		  {
+		      "username": "abc",
+		      "password":"p@ssw0rd",
+		      "mail":"abc@gmial.com"
+		  },
+		  {
+		      "username": "hindu",
+		      "password":"p@ssw0rd"
+		  },
+		   {
+		      "username": "xyz",
+		      "password":"p@ssw0rd",
+		  }
+		  ],
+		"isAssignVm":"True",
+		"isAutoMap":"True"
+	}
+
+Response :
+
+      [
+          {
+            "action": "creation",
+            "status: "abc successfully created and WIN-7 is assigned.",
+            "user": "abc",
+            "user_dn": "cn=abc,ou=users,ou=Police,dc=naanal,dc=local"
+          },
+          {
+            "action": "creation",
+            "status": "entryAlreadyExists while creating hindu",
+            "user": "hindu",
+             "user_dn": "cn=hindu,ou=users,ou=Police,dc=naanal,dc=local"
+          },
+          {
+            "action": "creation",
+            "status: "xyz successfully created and WIN-8 is assigned.",
+            "user": "xyz",
+            "user_dn": "cn=xyz,ou=users,ou=Police,dc=naanal,dc=local"
+          }
+        ]
+
+**Manually Assign VMs**
+
+Request Parameter :
+
+      {
+	      "users":[
+		  {
+		      "username": "abc",
+		      "password":"p@ssw0rd",
+		      "mail":"<bc@gmial.com",
+              "computer": "WINLAP"
+		  },
+		  {
+		      "username": "hindu",
+		      "password":"p@ssw0rd",
+              "computer": "MyLAP-PC"
+		  }
+		  ],
+		"isAssignVm":"True",
+		"isAutoMap":"False"
+	}
+
+Response :
+
+      [
+          {
+            "action": "creation",
+            "status: "abc successfully created and WINLAP is assigned.",
+            "user": "abc",
+            "user_dn": "cn=abc,ou=users,ou=Police,dc=naanal,dc=local"
+          },
+          {
+            "action": "creation",
+            "status": "hindu successfully created and MyLAP-PC is assigned.",
+            "user": "hindu",
+             "user_dn": "cn=hindu,ou=users,ou=Police,dc=naanal,dc=local"
+          }
+        ]
 ***
 
 > ##### Disable users
@@ -256,8 +351,14 @@ _**Automatically Assign Computers**_
 Request Parameter : 
 
 	{
-		"map" : [ "CN=user1,OU=users,OU=Police,DC=naanal,DC=local",
-		          "CN=user2,OU=users,OU=Police,DC=naanal,DC=local"
+		"map" : [ 
+		    {
+		        "user_dn":"CN=user1,OU=users,OU=Police,DC=naanal,DC=local"
+		    },
+		    {
+		        "user_dn":"CN=user2,OU=users,OU=Police,DC=naanal,DC=local"
+		    }
+		        
 		  ],
 		  
 		"autoMap" : "True"
