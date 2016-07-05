@@ -234,6 +234,57 @@ Response :
           }
         ]
 
+> ##### change DN  of the user:
+
+> | method | operation     | 
+> |:------:|:-------------:|
+> | PATCH   | Change the Dn,SamAccountName,userPrincipalName        |
+
+Request Parameter :
+
+        {
+              "user_dn":"CN=xyz,OU=Police,DC=naanal,DC=local",
+              "password":"",
+              "email":"shan@gmail.com",
+              "new_username":"shan1",
+              "change_pswd":"False",
+              "change_dn" : "True"
+        }
+
+Response :
+
+       [
+          "success",
+          "success",
+          "success"
+        ]
+
+
+
+
+> ##### reset the password of the  user from ADMIN GUI:
+
+> | method | operation     | 
+> |:------:|:-------------:|
+> | PATCH   | Change the user password by change the unicodepwd attribute      |
+
+Request Parameter :
+
+        {
+             "user_dn":"CN=XXX,CN=Users,DC=naanal,DC=local",
+             "password":"p@ssw0rd1",
+             "email":"",
+             "new_username":"",
+             "change_pswd":"True",
+             "change_dn" : "Flase"
+        }
+
+Response :
+
+       [
+          "success"          
+        ]
+
 #### 2. /api/ldap/computers/
 
 > ##### List Computers
