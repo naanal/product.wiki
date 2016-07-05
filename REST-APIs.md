@@ -209,13 +209,13 @@ Request Parameter :
         {
             "users" : [
                 {
-                    "username" : "xyz",
-                    "ou": "Police"
+                    "user_dn":"CN=xman,OU=Police,DC=naanal,DC=local",
+                    "username":"xman"
                 },
                 {
-                    "username" : "raja",
-                    "ou": "Police",
-                },
+                    "username":"xyz",
+                    "user_dn":"CN=xyz,OU=Police,DC=naanal,DC=local"
+                }
             ]
         }
 
@@ -225,12 +225,12 @@ Response :
           {
             "action": "disable",
             "status: "success",
-            "user": "xyz"
+            "user": "xman"
           },
           {
             "action": "disable",
             "status": "success",
-            "user": "abc"
+            "user": "xyz"
           }
         ]
 
