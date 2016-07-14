@@ -216,7 +216,8 @@ Request Parameter :
                     "username":"xyz",
                     "user_dn":"CN=xyz,OU=Police,DC=naanal,DC=local"
                 }
-            ]
+            ],
+            "enable":"False"
         }
 
 Response :
@@ -233,6 +234,44 @@ Response :
             "user": "xyz"
           }
         ]
+
+> ##### Enable users
+
+> | method | operation     | 
+> |:------:|:-------------:|
+> |  DELETE  | Enable in Active Directory        |
+
+Request Parameter :
+
+        {
+            "users" : [
+                {
+                    "user_dn":"CN=xman,OU=Police,DC=naanal,DC=local",
+                    "username":"xman"
+                },
+                {
+                    "username":"xyz",
+                    "user_dn":"CN=xyz,OU=Police,DC=naanal,DC=local"
+                }
+            ],
+            "enable":"True"
+        }
+
+Response :
+
+      [
+          {
+            "action": "Enable",
+            "status: "success",
+            "user": "xman"
+          },
+          {
+            "action": "enable",
+            "status": "success",
+            "user": "xyz"
+          }
+        ]
+
 
 > ##### change DN  of the user:
 
