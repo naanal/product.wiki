@@ -494,7 +494,7 @@ Request Parameter : None
 Response :
 
      [
-	       {
+      {
       "asctime": "2016-07-29 12:44:46,665",
       "clientip": "192.168.1.23",
       "levelname": "INFO",
@@ -508,13 +508,13 @@ Response :
       "message": "Status Disable user :: ins success",
       "username": "admin"
       },
-    {
+      {
       "asctime": "2016-07-29 12:44:46,670",
       "clientip": "192.168.1.23",
       "levelname": "INFO",
       "message": "Disable user:: yettu",
       "username": "admin"
       }
-]
+      ]
 
 ***
