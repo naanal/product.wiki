@@ -477,3 +477,44 @@ Response :
 	    "user": "CN=user2,OU=users,OU=Police,DC=naanal,DC=local"
 	  }
 	]
+
+
+
+### ADMINEVENT APIs
+
+#### 1. /api/log/
+> ##### List Events performed by admin users
+
+> | method | operation     | 
+> |:------:|:-------------:|
+> | GET   | List events from admin.log file       |
+
+Request Parameter : None
+
+Response :
+
+     [
+	       {
+      "asctime": "2016-07-29 12:44:46,665",
+      "clientip": "192.168.1.23",
+      "levelname": "INFO",
+      "message": "Disable user:: ins",
+      "username": "admin"
+       },
+     {
+      "asctime": "2016-07-29 12:44:46,670",
+      "clientip": "192.168.1.23",
+      "levelname": "INFO",
+      "message": "Status Disable user :: ins success",
+      "username": "admin"
+      },
+    {
+      "asctime": "2016-07-29 12:44:46,670",
+      "clientip": "192.168.1.23",
+      "levelname": "INFO",
+      "message": "Disable user:: yettu",
+      "username": "admin"
+      }
+]
+
+***
